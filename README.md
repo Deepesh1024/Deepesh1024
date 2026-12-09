@@ -58,7 +58,6 @@ Next is multi-turn GRPO for a browser agent in sandboxed environments.
 | [Ontogenetic Intelligence System](https://github.com/Deepesh1024/Ontogenetics-infant) | A computational model of infant development: learning to perceive, move and explore from nothing | Research prototype |
 | [MambaVision raster attention](https://github.com/Deepesh1024/mambavision-raster-attn) | Tested whether strip-shaped attention windows suit document images better than square ones | They don't, and the repo explains why |
 | [Multi-tenant GPU scheduling](https://github.com/Deepesh1024/multitenant) | Quantum-inspired scheduling of real PyTorch workloads across shared GPUs | Groundwork for my thesis on Multi-Instance GPU co-scheduling |
-| [Quantization × temperature study](https://github.com/AdityaX18/multi_model_quant_study) (co-built) | 7 GGUF quantization levels against fp16 on small tool-calling models, crossed with sampling temperature | About 300,000 generations with paired seeds |
 | [AdamOps](https://pypi.org/project/adamops/) | An end-to-end MLOps library on PyPI | I led the 4-person team that built it |
 
 ## Before Sandlogic
