@@ -27,7 +27,7 @@ Two public pieces sit next to this work. [capability](https://github.com/Deepesh
 
 ### 2. A decision model for manufacturing agents
 
-I lead a program to build the model that makes decisions inside agentic manufacturing automation. The target is decisions that are accurate and cheap enough in compute to run on every step of a workflow. It's in development, so there are no numbers to share yet. It builds on NSGA, an explainable decision engine I built earlier that pairs transformer embeddings with a hard-constraint rule graph and a weighted Hungarian solver, and gives a human-readable reason for every decision. IISc faculty and labs validated it.
+I lead a program to build the model that makes decisions inside agentic manufacturing automation. I delivered a working first version early, and it is now in use and being tested in product workflows with large global automotive manufacturers. I now lead research on the transformer architecture at its core, so that decisions are more accurate and cheap enough in compute to run on every step of a workflow. The details are confidential.
 
 ### 3. RL that makes small models beat bigger ones
 
@@ -63,7 +63,9 @@ Next is multi-turn GRPO for a browser agent in sandboxed environments.
 
 ## Before Sandlogic
 
-At ARC-Net (IISc) I went from lead researcher to project lead, running a 5-engineer team that shipped a multimodal assessment system combining Whisper, PaddleOCR and body-movement analysis. It agreed with expert evaluators 98.54% of the time and served 2,000+ daily users at IISc and IIM Bangalore at 99.9% uptime. I also co-founded Cognitive MetricLabs, an explainable-AI lab, and interned at ARTPARK.
+At ARC-Net (ARTPARK, IISc) I built a multimodal assessment system from scratch with one data scientist, combining Whisper, PaddleOCR and body-movement analysis, then scaled it to production and led the 5-engineer team that delivered it. It agreed with expert evaluators 98.54% of the time and served 2,000+ daily users at IISc and IIM Bangalore at 99.9% uptime. Before that I interned at ARTPARK.
+
+I also co-founded Cognitive MetricLabs, an explainable-AI lab, where I built NSGA, an explainable decision engine that pairs transformer embeddings with a hard-constraint rule graph and a weighted Hungarian solver and gives a human-readable reason for every decision (validated by IISc faculty and labs), and DOT, a skill-verification product used by 3 startups.
 
 ## Papers and awards
 
